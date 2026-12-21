@@ -16,7 +16,7 @@ For a detailed, chronological record of all technical changes, see the **Changel
 **Draft Date:** November 27, 2026
 **Status:** Draft (tag `v1.3.0-draft.1`; backward-compatible with v1.2.0)
 
-Draft 1 of v1.3.0, a minor release: every addition is optional, nothing in v1.2.0 changes meaning, and every v1.2.0 document validates against v1.3.0. Under the [release policy](/docs/governance/versioning-release-policy) it becomes final after 2 independent adopters implement and validate a draft. It also carries the importer changes written for a 1.2.1 that was not tagged. The full record is in the [changelog](/docs/changelog) and [the schema repository's changelog](https://github.com/Benefit-Plan-Standard/benefit-plan-schema/blob/main/docs/changelog.md).
+Draft 1 of v1.3.0, a minor release: every addition is optional, nothing in v1.2.0 changes meaning, and every v1.2.0 document validates against v1.3.0. Under the [release policy](/docs/governance/versioning-release-policy) it becomes final after at least 1 independent adopter and the reference implementation, HealthPlanAPI, implement and validate a draft; until now the rule was at least 2 independent adopters. It also carries the importer changes written for a 1.2.1 that was not tagged. The full record is in the [changelog](/docs/changelog) and [the schema repository's changelog](https://github.com/Benefit-Plan-Standard/benefit-plan-schema/blob/main/docs/changelog.md).
 
 ## 📐 What v1.3.0 Draft 1 Adds
 
@@ -36,7 +36,7 @@ Draft 1 of v1.3.0, a minor release: every addition is optional, nothing in v1.2.
 
 ## 📝 Known Gaps
 
-- The 1.3.0 draft has 1 draft so far and no adopter validation yet; the final waits for it.
+- Draft 1 is validated by 1 independent adopter, RxCare, on documents that carry no combined slot, and by the reference implementation, HealthPlanAPI, which is not independent. The combined slots have been validated by the reference implementation only.
 - The HL7 validator has not been run over the Bundles regenerated for draft 1.
 
 ---
